@@ -1,0 +1,259 @@
+/* ── Base styles ─────────────────────────────────────────── */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Page header ─────────────────────────────────────────── */
+
+.ssk_header {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  padding: 20px 0;
+  margin-bottom: 24px;
+  border-bottom: 3px solid #6c63ff;
+}
+
+.ssk_header h1 {
+  margin: 0 0 4px 0;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.ssk_header p {
+  margin: 0;
+  font-size: 14px;
+  color: #aaaacc;
+}
+
+/* ── Main content spacing ────────────────────────────────── */
+
+main.container {
+  padding-top: 16px;
+  padding-bottom: 40px;
+}
+
+/* ── Module cards — shared styles for all three modules ──── */
+
+.ssk_card {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.ssk_card_header {
+  background-color: #1a1a2e;
+  padding: 12px 16px;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #cccccc;
+}
+
+/* Module title styling */
+.ssk_card_header h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #a78bfa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ssk_card_body {
+  padding: 20px;
+}
+
+.ssk_card_footer {
+  padding: 16px;
+  border-top: 1px solid #cccccc;
+  background-color: #f9f9f9;
+  border-radius: 0 0 8px 8px;
+}
+
+/* ── Button ──────────────────────────────────────────────── */
+
+.ssk_btn {
+  background-color: #6c63ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Darker shade on hover to show interactivity */
+.ssk_btn:hover {
+  background-color: #5a52d5;
+}
+
+/* Grey out the button when disabled to indicate it is inactive */
+.ssk_btn:disabled {
+  background-color: #aaaaaa;
+  cursor: not-allowed;
+}
+
+/* ── Form labels ─────────────────────────────────────────── */
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  color: #444444;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+/* ── Text inputs ─────────────────────────────────────────── */
+
+.ssk_input {
+  width: 100%;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 14px;
+  color: #222222;
+  background-color: #ffffff;
+  margin-bottom: 8px;
+}
+
+/* ── User profile avatar image ───────────────────────────── */
+
+.ssk_avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #6c63ff;
+  display: block;
+  margin: 0 auto 12px auto;
+}
+
+/* Centre the user name and age text */
+.ssk_card_body h3 {
+  text-align: center;
+  margin: 0 0 6px 0;
+  color: #1a1a2e;
+}
+
+.ssk_card_body p {
+  text-align: center;
+  color: #555555;
+  margin: 0;
+}
+
+/* ── Weather results display ─────────────────────────────── */
+
+.ssk_weather_display {
+  background-color: #f0f0ff;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+/* Left-align weather text to improve readability */
+.ssk_weather_display p {
+  text-align: left;
+  margin: 6px 0;
+  color: #222222;
+  font-size: 14px;
+}
+
+/* ── Dictionary results display ──────────────────────────── */
+
+.ssk_definition {
+  background-color: #f9f9f9;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+/* Display the defined word prominently */
+.ssk_definition h3 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+  color: #1a1a2e;
+  text-transform: capitalize;
+}
+
+.ssk_definition p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #444444;
+}
+
+/* ── Error message ───────────────────────────────────────── */
+
+/* Red background and text to clearly communicate an error to the user */
+.ssk_error {
+  background-color: #fff0f0;
+  border: 1px solid #ffaaaa;
+  border-radius: 6px;
+  color: #cc0000;
+  padding: 10px 14px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ── Row spacing ─────────────────────────────────────────── */
+
+.row {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+/* ── Page footer ─────────────────────────────────────────── */
+
+.ssk_footer {
+  background-color: #1a1a2e;
+  color: #aaaacc;
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 32px;
+  border-top: 3px solid #6c63ff;
+}
+
+.ssk_footer p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* ── Media query for small screens (max 576px) ───────────── */
+/* Adjusts font sizes and spacing so the layout remains readable on mobile */
+
+@media (max-width: 576px) {
+
+  .ssk_header h1 {
+    font-size: 18px;
+  }
+
+  .ssk_card_body {
+    padding: 14px;
+  }
+
+  .ssk_card_footer {
+    padding: 12px;
+  }
+
+  /* Reduce avatar size on small screens */
+  .ssk_avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .ssk_definition h3 {
+    font-size: 18px;
+  }
+
+  .ssk_btn {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+
+}
